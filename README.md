@@ -5,7 +5,7 @@
 ###
 
 <div align="center">
-  <a href="https://guiwohl.com"><img height="200" src="assets/GW-icn.webp"  /></a>
+  <a href="https://guiwohl.com"><img height="200" src="assets/GW-icon.webp"  /></a>
 </div>
 
 <p align="center"><a href="https://guiwohl.com">guiwohl.com</a></p>
